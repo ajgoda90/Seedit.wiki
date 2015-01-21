@@ -1,12 +1,12 @@
 
-**Scrum Master (temporary)**
-* Nicolas Pineda
+**Scrum Master **
+* Adam Christiansen
 
 **UX Designers**
-* Nicolas Pineda
+* Nicolas Pineda (lead)
 
 **Front End Developers**
-* Andrew Hyte
+* Andrew Hyte (lead)
 
 **Back End Developers**
-* Joshua Grigg
+* Joshua Grigg (lead)
