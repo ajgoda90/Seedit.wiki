@@ -1,5 +1,5 @@
 
-**Scrum Master **
+**Scrum Master**
 * Adam Christiansen
 
 **UX Designers**
