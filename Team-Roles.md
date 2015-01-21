@@ -1,23 +1,12 @@
 
-
-    Joseph Hovik
-
-    Mike Seeley
-    Taylor Bell
-    Adam Christiansen
-    Adam Johnson
-    Joshua Grigg
-
-
-
 **Scrum Master (temporary)**
-    Nicolas Pineda
+    * Nicolas Pineda
 
 **UX Designers**
-    Nicolas Pineda
+    * Nicolas Pineda
 
 **Front End Developers**
-Andrew Hyte
+* Andrew Hyte
 
 **Back End Developers**
-Joshua Grigg
+* Joshua Grigg
