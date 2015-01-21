@@ -1,9 +1,9 @@
 
 **Scrum Master (temporary)**
-    * Nicolas Pineda
+* Nicolas Pineda
 
 **UX Designers**
-    * Nicolas Pineda
+* Nicolas Pineda
 
 **Front End Developers**
 * Andrew Hyte
