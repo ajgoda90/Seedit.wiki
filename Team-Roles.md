@@ -10,3 +10,4 @@
 
 **Back End Developers**
 * Joshua Grigg (lead)
+* Joseph Hovik
