@@ -7,6 +7,7 @@
 
 **Front End Developers**
 * Andrew Hyte (lead)
+* Mike Seeley
 
 **Back End Developers**
 * Joshua Grigg (lead)
