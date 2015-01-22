@@ -2,9 +2,10 @@
 **Scrum Master**
 * Adam Christiansen
 
-**UX Designers**
+**UX Designers & Testers**
 * Nicolas Pineda (lead)
 * Adam Christiansen
+* Adam Johnson
 
 **Front End Developers**
 * Andrew Hyte (lead)
