@@ -4,6 +4,7 @@
 
 **UX Designers**
 * Nicolas Pineda (lead)
+* Adam Christiansen
 
 **Front End Developers**
 * Andrew Hyte (lead)
