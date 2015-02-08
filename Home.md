@@ -2,7 +2,7 @@ Welcome to the Seedit wiki!
 
 #Deliverables
 
-### [Team Members] (https://github.com/ajgoda90/Seedit/wiki/team-members]
+### [Team Members] (https://github.com/ajgoda90/Seedit/wiki/Team-Members)
 
 ### [Organization Chart](https://github.com/ajgoda90/Seedit/wiki/Org-Chart)
 
