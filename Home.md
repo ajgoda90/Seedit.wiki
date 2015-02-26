@@ -9,3 +9,5 @@ Welcome to the Seedit wiki!
 ### [Pert Chart] (https://www.lucidchart.com/publicSegments/view/54d6dbe3-8ae0-41f3-8399-3cfe0a00dd31/image.png)
 ### [Gantt Chart] (https://www.lucidchart.com/publicSegments/view/54d6ed9b-4d60-4d50-92b0-5bb70a00816a/image.png)
 
+## [Frontend](https://github.com/ajgoda90/Seedit/wiki/Frontend)
+
