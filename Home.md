@@ -10,4 +10,4 @@ Welcome to the Seedit wiki!
 ### [Gantt Chart] (https://www.lucidchart.com/publicSegments/view/54d6ed9b-4d60-4d50-92b0-5bb70a00816a/image.png)
 
 ## [Frontend](https://github.com/ajgoda90/Seedit/wiki/Frontend)
-## [Test Plan](https://github.com/ajgoda90/Seedit/blob/master/SeeditTestPlan.pdf)
+## [Test Plan and Specification](https://github.com/ajgoda90/Seedit/blob/master/SeeditTestPlan.pdf)
