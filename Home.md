@@ -11,3 +11,4 @@ Welcome to the Seedit wiki!
 
 ## [Frontend](https://github.com/ajgoda90/Seedit/wiki/Frontend)
 ## [Test Plan and Specification](https://github.com/ajgoda90/Seedit/blob/master/SeeditTestPlan.pdf)
+Our team performed both our code review and post mortem.
