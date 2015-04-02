@@ -1,1 +1,1 @@
-# Our team performed both our code review and post mortem.
+# Our team performed 50 minutes of code review and 10 minutes post mortem.
